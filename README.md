@@ -1,13 +1,13 @@
 # API for Voices.az
 
 
-[![Latest Version](https://img.shields.io/github/release/almazovelnar/voices-api.svg?style=flat-square)](https://github.com/almazovelnar/voices-api/releases)
+[![Latest Version](https://img.shields.io/github/release/voices-az/voices-api.svg?style=flat-square)](https://github.com/voices-az/voices-api/releases)
 
 ----------
 
 ## Installation
 
-- [Voices.az API Docs]([https://voices.az/api/documentation)
+- [Voices.az API Docs](https://voices.az/api/docs)
 - [Voices.az API on Packagist](https://packagist.org/packages/voices-az/api)
 - [Voices.az API on GitHub](https://github.com/voices-az/api)
 
