@@ -1,7 +1,7 @@
 # API for Voices.az
 
 
-[![Latest Version](https://img.shields.io/github/release/voices-az/voices-api.svg?style=flat-square)](https://github.com/voices-az/voices-api/releases)
+[![Latest Version](https://img.shields.io/github/release/voices-az/api.svg?style=flat-square)](https://github.com/voices-az/api/releases)
 
 ----------
 
