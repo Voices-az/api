@@ -12,11 +12,11 @@
   ],
   "authors": [
     {
-      "name": "Elnar Almazov",
-      "email": "almazovelnar96@gmail.com",
-      "role": "Developer"
+      "name": "Learning Machine",
+      "email": "salam@learningmachine.az"
     }
   ],
+  "abandoned": true,
   "require": {
     "php": ">=8.0",
     "guzzlehttp/psr7": "^2.6",
