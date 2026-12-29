@@ -1,5 +1,16 @@
 # API for Voices.az
 
+> **This package is outdated and no longer maintained.** It was written in 2024 and covers
+> only a small part of today's Voices.az API.
+>
+> Use instead:
+>
+> - the [Voices.az API documentation](https://voices.az/docs) - the API works with any HTTP client, PHP included;
+> - the official Python client [voices-az](https://pypi.org/project/voices-az/) ([source](https://github.com/Voices-az/voices-python)).
+>
+> Questions: info@voices.az
+
+
 
 [![Latest Version](https://img.shields.io/github/release/voices-az/api.svg?style=flat-square)](https://github.com/voices-az/api/releases)
 
